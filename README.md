@@ -1,7 +1,6 @@
-# NeetCode Solutions 
-## What is this?
+# NeetCode 150 Solutions 
 
-## Repository structure
+Repository structure
 
 Solutions are organized by topic folder, then problem ID. Each submission is stored as a separate file:
 
@@ -13,7 +12,7 @@ Solutions are organized by topic folder, then problem ID. Each submission is sto
     ...
 ```
 
-**Example:**
+Example:
 ```
 Data Structures & Algorithms/two-integer-sum/submission-0.py
 Data Structures & Algorithms/binary-search/submission-0.ts
